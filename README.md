@@ -1,2 +1,10 @@
 # California-Housing-Price-Predictor
 Baseline Linear Regression model using the California Housing dataset for Task 1.
+Add completed notebook and PDF report for ML Task 1.
+📊 Project Overview
+Topic: California Housing Price Prediction using Ordinary Least Squares (OLS) Linear Regression.
+Objective: Build an end-to-end Machine Learning baseline pipeline to ingest data, perform exploratory analysis, train a model, evaluate metrics, and establish model persistence.
+Dataset: California Housing Dataset (20,640 records, 8 features, 0 missing values). The exploratory analysis proved that Median Income (MedInc) holds the strongest positive correlation (~0.69) with housing values.
+📈 Core Performance Metrics
+The model was trained on an 80/20 train/test split and achieved the following scores on unseen data:
+Mean Absolute Error (MAE): 0.533 (On average, the predictions deviate from the true property values by approximately $53,300).Root Mean Squared Error (RMSE): 0.746 (Highlights the standard deviation of residuals and penalizes outlier errors heavily).R-squared ($R^2$) Score: 0.576 (The baseline linear model successfully accounts for 57.6% of the variance in California housing prices).🛠 Completed DeliverablesCalifornia_Housing_Linear_Regression.ipynb (Jupyter Notebook): Contains the complete data pipeline, structured explanatory comments, exploratory correlation heatmaps, model training scripts, evaluation graphs, and an interactive command-line user input UI for live price predictions.task1_ml_linear_regression_report.pdf (Technical Report): A polished, 4-page publication-quality formal PDF document featuring an executive summary, complete feature breakdown tables, statistical methodology, residual analysis, and specific engineering concepts for future model iteration (such as moving to non-linear tree ensembles like XGBoost).housing_model.pkl (Saved Binary Model): Fully achieved the optional bonus task by implementing model serialization via the pickle library, allowing the optimized intelligence parameters to be stored and reused without retraining.
